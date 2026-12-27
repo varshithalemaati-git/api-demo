@@ -15,6 +15,15 @@ Open this folder in VS Code, click Go Live and open index.html.
 ## Workflow
 CSV input -> JSON equivalent -> mock fetch -> check values -> product cards and cart.
 
+## Page states
+- Loading: shows "Loading products..." while waiting.
+- Empty: shows "No products found."
+- Error: shows "Could not load products" with the reason.
+
+## Steps
+Started from the Task 2 cart. Replaced CSV loading with a mock fetch for JSON,
+added loading, empty and error messages, then tested each case.
+
 ## Test addresses
 - index.html
 - index.html?file=empty.json
