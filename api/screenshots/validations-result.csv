@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 products shown,24 products shown,Pass,screenshots/T01.mp4
+T02,Empty input,No products found,No products found was shown,Pass,screenshots/T02.png
+T03,Constraint violation,Invalid price and button unavailable,Invalid price and Unavailable shown,Pass,screenshots/T03.png
+T04,API error,Error 500 message,Could not load products (Error 500) shown,Pass,screenshots/T04.png  
